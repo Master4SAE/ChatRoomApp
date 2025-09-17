@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Socket.IO Chat</title>
+  </head>
+  <body>
+    <div>
+      <label>Change Name: </label>
+      <input id="usernameInput" placeholder="Enter a name" />
+      <button id="setNameBtn">Set Name</button>
+    </div>
+
+    <div class="dropdown-content">
+      <label>Rooms: </label>
+      <button id="game">game</button>
+      <button id="life">life</button>
+    </div>
+
+    <ul id="messages"></ul>
+
+    <form id="form" action="">
+      <input id="input" autocomplete="off" />
+      <button>Send</button>
+    </form>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script type="text/javascript" src="client.js"></script>
+  </body>
+</html>
